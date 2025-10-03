@@ -78,7 +78,8 @@ This project requires **5 MySQL tables**:
 
 ### 📋 Customer Details
 
-![Customer Details](https://github.com/ayushguptasah/Electricity_Billing_System/assets/72430178/5bafadc6-2acf-4e21-bc9a-040814a10f57)
+<img width="1030" height="738" alt="image" src="https://github.com/user-attachments/assets/bbc9bb2f-cc3e-497c-a2b4-f8afcb57aa5a" />
+
 
 ### 🧾 Generate Bill
 
